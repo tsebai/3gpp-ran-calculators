@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ran-3gpp-calc"
+version = "0.1.0"
+description = "Deterministic 3GPP RAN & RF engineering calculators: LTE TS 36.213 PA/PB CRS EPRE, LTE/5G NR PCI Mod 3/4/30 auditor, 5G NSA TR 38.913 latency budget, and RRC/NAS timers."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Takwa Sebai" }
+]
+keywords = ["3gpp", "5g-nr", "lte", "rf-engineering", "pci", "ran", "telecom", "latency"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Telecommunications Industry",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+
+[project.scripts]
+ran-3gpp-calc = "ran_3gpp_calc.cli:main"
+
+[project.urls]
+Homepage = "https://takwasebai.com/en/calculators/"
+Documentation = "https://takwasebai.com/en/calculators/"
+Repository = "https://github.com/tsebai/3gpp-ran-calculators"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ran_3gpp_calc = ["py.typed"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
