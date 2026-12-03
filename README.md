@@ -1,5 +1,8 @@
 # 3GPP RAN & RF Calculators (`ran-3gpp-calc`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24796699.svg)](https://doi.org/10.5281/zenodo.24796699)
+
+
 Zero-dependency, strictly typed (`PEP 561`) Python library and CLI implementing deterministic 3GPP radio engineering calculations used in live 4G LTE and 5G NR optimization reviews:
 
 1. **LTE Downlink Power Split (`3GPP TS 36.213` Section 5.2)**: Exact `rho_B / rho_A` ratio across 1, 2, and 4 CRS antenna ports, CRS EPRE (`dBm`), Type-A / Type-B PDSCH EPRE, and cell-edge footprint delta before changing `PA` / `PB`.
